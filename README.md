@@ -1,5 +1,5 @@
 ## What is this?
-This is a repackaging of a version of the snowball-stemmer found at http://snowball.tartarus.org/ so that it's available
+This is a repackaging of a version of the snowball-stemmer found at https://snowballstem.org/ so that it's available
 on Maven Central.
 
 ## Maven
@@ -23,7 +23,7 @@ the end followed by my patch revision number (to fix anything weird that I intro
 use 1.3.0.581.1.
 
 ## License
-This is a copy of the details about the license from [here](http://snowball.tartarus.org/license.php):
+This is a copy of the details about the license from [here](https://snowballstem.org/license):
 
 ```
 All the software given out on this Snowball site is covered by the BSD License
@@ -43,5 +43,5 @@ Snowball software.
 ```
 
 ## References
-* http://snowball.tartarus.org
+* https://snowballstem.org
 * https://github.com/snowballstem
